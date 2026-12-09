@@ -1010,3 +1010,10 @@ footer .inner {
   .contact-card dl { grid-template-columns: 1fr; gap: 2px 0; }
   .contact-card dd { margin-bottom: 12px; }
 }
+
+/* v5: 한글 단어가 줄 끝에서 중간에 끊기지 않도록 */
+body, h1, h2, h3, h4, p, li, dd, dt, td, th, figcaption, .tl-sub, .tl-meta, .section-kicker, .lede {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.contact-card dd { overflow-wrap: anywhere; }
